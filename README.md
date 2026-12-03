@@ -1,29 +1,62 @@
 # Spritke
 
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![.NET 8](https://img.shields.io/badge/.NET%208-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![.NET 10](https://img.shields.io/badge/.NET%2010-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Avalonia UI](https://img.shields.io/badge/Avalonia%20UI-8B44AC?style=for-the-badge&logoColor=white)
 ![SkiaSharp](https://img.shields.io/badge/SkiaSharp-0288D1?style=for-the-badge&logoColor=white)
 ![Platforms](https://img.shields.io/badge/Platforms-Windows-0288D1?style=for-the-badge)
-![Status](https://img.shields.io/badge/Status-In%20Development-success?style=for-the-badge)
+![Version](https://img.shields.io/badge/Version-2.0.0-success?style=for-the-badge)
+![Price](https://img.shields.io/badge/Price-Free-success?style=for-the-badge)
 
-Professional **pixel art and sprite animation editor** for the desktop, built with **C#**, **Avalonia UI** and **SkiaSharp**.
+Fast, portable **pixel art and sprite animation editor** for the desktop, built with **C#**, **Avalonia UI** and **SkiaSharp**. It opens instantly, fits in a single executable and exports straight to your game engine.
 
-**Source code:** private (commercial project). A code walkthrough is available on request at **iker.cruzado.jimenez.dev@gmail.com**.
+**Free to download and use.** Coming soon to **itch.io**.
+
+**Source code:** private. A code walkthrough is available on request at **iker.cruzado.jimenez.dev@gmail.com**.
 
 ---
 
 ## What is Spritke?
 
-Spritke brings drawing, color management, layers and frame-by-frame animation together in a single dark, distraction-free workspace, so a sprite can go from first sketch to exported animation without leaving the app. The toolset is built around how pixel artists actually work: a pencil with **Pixel Perfect** mode to keep clean one-pixel lines, eraser, bucket fill, eyedropper, lines, shapes and selection, plus **dithering**, adjustable brush size and **mirror drawing** on the X and Y axes. Colors are handled with a color wheel, brightness control, a **7-step color ramp** and saved favorite palettes, while canvas tools cover resizing, trimming, flipping, 90° rotation, automatic outlines, a pixel grid and a **3×3 tilemap preview** for seamless tiles.
+Spritke brings drawing, color management, layers and frame-by-frame animation together in a single dark, distraction-free workspace, so a sprite can go from first sketch to exported animation without leaving the app. The toolset is built around how pixel artists actually work: a pencil with **Pixel Perfect** mode to keep clean one-pixel lines, eraser, bucket fill, eyedropper, lines, shapes, **dithering**, adjustable brush size and **mirror drawing** on the X and Y axes. Colors are handled with a color wheel, brightness control, a **7-step color ramp** and saved palettes (with `.hex`, `.gpl` and `.pal` import and export), while canvas tools cover resizing, trimming, flipping, 90° rotation, automatic outlines, a pixel grid, an **8, 16 or 32 px guide grid** and a **3×3 tilemap preview** for seamless tiles.
 
-Beyond drawing, Spritke includes the pieces that usually require switching between programs. **Layers** can be added, duplicated, merged, reordered, locked and faded with per-layer opacity. A **live monitor** previews the sprite at 1:1 and 2:1 scale while you work, a **reference board** keeps inspiration at hand, and a **tracing overlay** lets you place an image on the canvas and draw over it. The **animation timeline** supports playback at a chosen FPS, onion skinning with adjustable opacity, per-frame duration and tags to organize animation states, and finished work is saved in Spritke's own `.spritke` format or exported for use in games.
+Selection works in three modes (rectangle, lasso and by color), and any of them can **add with Shift and subtract with Alt**. Color selection has an adjustable **tolerance** and an option to include diagonals, which makes it easy to pick shapes out of imported images.
+
+Beyond drawing, Spritke includes the pieces that usually require switching between programs. **Layers** can be added, duplicated, merged, reordered, locked and faded with per-layer opacity and **blend modes** (Normal, Multiply and Add). A **live monitor** previews the sprite at 1:1 and 2:1 scale while you work, a **reference board** keeps inspiration at hand, and a **tracing overlay** lets you place an image on the canvas and draw over it. The **animation timeline** supports playback at a chosen FPS, onion skinning, per-frame duration and tags to organize animation states (Idle, Run, Attack...).
+
+---
+
+## Made for game production
+
+- **Collision boxes and pivot per frame.** Draw **hitboxes**, **hurtboxes** and **solid** boxes, and place a **pivot point**, on every frame. They are game metadata: they show on the canvas and in the preview but never in the exported image, and they can be copied to a whole animation tag or to every frame.
+- **Engine-ready export.** PNG, **spritesheet + JSON** (Unity / Godot) and animated GIF, with pixel-perfect scaling from 1x to 16x and export per animation tag. The spritesheet JSON includes each frame's collision boxes and pivot.
+- **Spritesheet import.** Slice an existing sheet into frames, as a new project or appended to the current one.
+- **Command line.** Export without opening the window, for build scripts:
+  `Spritke.exe hero.spritke --export hero.png --sheet --scale 2 --tag Run`
+  `--new 32x32` starts directly on a blank canvas of that size.
+
+---
+
+## Create pixel art with Claude (optional)
+
+Spritke has an optional **extension for Claude Desktop** (`Spritke.mcpb`, installed with a double click). It lets you ask Claude to draw sprites, animate them and set up their collision boxes with Spritke's own engine, check the result, and open it in the editor to keep working by hand. It runs on your computer and uses your own Claude account.
+
+*Spritke's Claude Desktop extension is an independent project; it is not affiliated with, sponsored or endorsed by Anthropic.*
+
+---
+
+## Comfortable to use
+
+- **Spanish and English**, switchable at any time without restarting.
+- **Every action has a keyboard shortcut**, and all of them can be changed in the Controls window (F1).
+- Autosave with crash recovery, and a welcome screen with quick canvas sizes and recent projects.
+- **Works offline and collects no data.**
 
 ---
 
 ## Target Audience
 
-Spritke is designed for **indie game developers** and **pixel artists** who need to create and animate sprites quickly, without the complexity of a general-purpose image editor. It is especially suited to small teams and solo developers who handle their own art, since tilemap preview, outlines, animation tags and export are aimed directly at game production. Its clear layout and keyboard shortcuts (shown in the status bar) also make it approachable for **students and hobbyists** taking their first steps in pixel art, while still offering the depth that experienced artists expect.
+Spritke is designed for **indie game developers** and **pixel artists** who need to create and animate sprites quickly, without the complexity of a general-purpose image editor. It is especially suited to small teams and solo developers who handle their own art, since collision boxes, tilemap preview, animation tags and engine-ready export are aimed directly at game production. Its clear layout and keyboard shortcuts also make it approachable for **students and hobbyists** taking their first steps in pixel art, while still offering the depth that experienced artists expect.
 
 ---
 
@@ -39,7 +72,7 @@ Drawing tools and color management on the left, the canvas in the center, the li
 
 ## Languages & Technologies
 
-Spritke is written in **C#** on **.NET 8**. The user interface is built with **Avalonia UI**, a cross-platform XAML framework, which keeps the door open to running on Windows, macOS and Linux from the same codebase. All canvas rendering is done with **SkiaSharp**, a high-performance 2D graphics library based on Google's Skia engine, which keeps drawing, zooming and animation playback smooth even on large canvases.
+Spritke is written in **C#** on **.NET 10** and ships as a single self-contained executable for 64-bit Windows 10 and 11. The user interface is built with **Avalonia UI**, a cross-platform XAML framework, which keeps the door open to macOS and Linux from the same codebase. All canvas rendering is done with **SkiaSharp**, a high-performance 2D graphics library based on Google's Skia engine, which keeps drawing, zooming and animation playback smooth even on large canvases.
 
 ---
 
@@ -47,4 +80,6 @@ Spritke is written in **C#** on **.NET 8**. The user interface is built with **A
 
 Copyright © 2026 Iker Cruzado Jiménez. All rights reserved.
 
-This repository is publicly available strictly for **portfolio purposes** and contains only documentation and images. Spritke is proprietary software: no license is granted to copy, modify, distribute, or use any part of the product for commercial or non-commercial purposes without explicit written permission from the author.
+**The program** is free to download and use, for personal or commercial work, under its own end-user license, which is included in the download. The sprites and animations you create with Spritke are yours.
+
+**This repository** is public for **portfolio purposes** and contains only documentation and images. Its contents may not be copied, modified or redistributed without written permission from the author. The source code is not public.
