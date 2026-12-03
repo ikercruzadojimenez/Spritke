@@ -64,9 +64,15 @@ Spritke is designed for **indie game developers** and **pixel artists** who need
 
 | Desktop (Windows) — Editor Workspace |
 | :---: |
-| ![Editor Workspace](screenshots/spritke_editor.png) |
+| ![Editor Workspace](screenshots/spritke_sprite.png) |
 
-Drawing tools and color management on the left, the canvas in the center, the live 1:1 / 2:1 monitor, layers and tracing overlay on the right, and the animation timeline with onion skinning along the bottom.
+Drawing tools and color management on the left, the canvas in the center, the live 1:1 / 2:1 monitor, layers with blend modes and the tracing overlay on the right, and the animation timeline with tags and onion skinning along the bottom.
+
+| Collision Boxes and Pivot |
+| :---: |
+| ![Collision Boxes and Pivot](screenshots/spritke_collisions.png) |
+
+The same sprite with its collision data visible: the **hurtbox** (green) covers the body, the **solid** box (blue) is used for terrain collisions, the **hitbox** (red) follows the sword slash, and the **pivot** (yellow) sits between the feet. None of it is drawn into the exported image.
 
 ---
 
