@@ -64,7 +64,7 @@ Spritke is designed for **indie game developers** and **pixel artists** who need
 
 | Desktop (Windows) — Editor Workspace |
 | :---: |
-| ![Editor Workspace](screenshots/spritke_sprite.png) |
+| ![Editor Workspace](screenshots/spritke_boss.png) |
 
 Drawing tools and color management on the left, the canvas in the center, the live 1:1 / 2:1 monitor, layers with blend modes and the tracing overlay on the right, and the animation timeline with tags and onion skinning along the bottom.
 
