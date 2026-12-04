@@ -72,7 +72,7 @@ Drawing tools and color management on the left, the canvas in the center, the li
 | :---: |
 | ![Collision Boxes and Pivot](screenshots/spritke_collisions.png) |
 
-The same sprite with its collision data visible: the **hurtbox** (green) covers the body, the **solid** box (blue) is used for terrain collisions, the **hitbox** (red) follows the sword slash, and the **pivot** (yellow) sits between the feet. None of it is drawn into the exported image.
+A knight sprite with its collision data visible: the **hurtbox** (green) covers the body, the **solid** box (blue) is used for terrain collisions, the **hitbox** (red) follows the sword slash, and the **pivot** (yellow) sits between the feet. None of it is drawn into the exported image.
 
 ---
 
