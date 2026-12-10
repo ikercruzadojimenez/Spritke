@@ -10,7 +10,13 @@
 
 Fast, portable **pixel art and sprite animation editor** for the desktop, built with **C#**, **Avalonia UI** and **SkiaSharp**. It opens instantly, fits in a single executable and exports straight to your game engine.
 
-**Free to download and use.** Coming soon to **itch.io**.
+**Free to download and use.**
+
+[![Download for Windows](https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/Spritke.exe)
+
+Single portable executable, no installation needed. All versions and release notes are on the [Releases](https://github.com/ikercruzadojimenez/Spritke/releases) page.
+
+> **Windows SmartScreen:** the executable is not code-signed yet, so Windows may show a *"Windows protected your PC"* warning the first time you run it. Click **More info → Run anyway**.
 
 **Source code:** private. A code walkthrough is available on request at **iker.cruzado.jimenez.dev@gmail.com**.
 
