@@ -88,4 +88,6 @@ Copyright © 2026 Iker Cruzado Jiménez. All rights reserved.
 
 **The program** is free to download and use, for personal or commercial work, under its own end-user license, which is included in the download. The sprites and animations you create with Spritke are yours.
 
-**This repository** is public for **portfolio purposes** and contains only documentation and images. Its contents may not be copied, modified or redistributed without written permission from the author. The source code is not public.
+**Privacy:** Spritke and its Claude Desktop extension work offline and collect no data. See the [privacy policy](PRIVACY.md) and the [legal notice](LEGAL-NOTICE.md) (Spanish and English). Spritke uses third-party software under the MIT, BSD and OFL licenses (see `AVISOS-DE-TERCEROS.txt`, included in the download). Contact: **iker.cruzado.jimenez.dev@gmail.com**.
+
+**This repository** is public for **portfolio purposes** and to distribute the program through its releases; it contains only documentation and images. Its contents may not be copied, modified or redistributed without written permission from the author. The source code is not public.
