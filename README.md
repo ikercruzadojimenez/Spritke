@@ -13,8 +13,9 @@ Fast, portable **pixel art and sprite animation editor** for the desktop, built 
 **Free to download and use.**
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%2010%20%2F%2011-7c3aed?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/Spritke.exe)
+[![Claude Desktop extension](https://img.shields.io/badge/Claude%20Desktop-Extension%20(.mcpb)-555555?style=for-the-badge)](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/Spritke.mcpb)
 
-Single portable executable, no installation needed. All versions and release notes are on the [Releases](https://github.com/ikercruzadojimenez/Spritke/releases) page, together with **`Spritke.mcpb`**, an optional extension to create pixel art with [Claude Desktop](https://claude.ai/download).
+Single portable executable, no installation needed. **`Spritke.mcpb`** is an optional extension to create pixel art with [Claude Desktop](https://claude.ai/download): double-click it to install it. All versions and release notes are on the [Releases](https://github.com/ikercruzadojimenez/Spritke/releases) page.
 
 > **Windows SmartScreen:** the executable is not code-signed yet, so Windows may show a *"Windows protected your PC"* warning the first time you run it. Click **More info → Run anyway**.
 
@@ -92,8 +93,8 @@ Spritke is written in **C#** on **.NET 10** and ships as a single self-contained
 
 Copyright © 2026 Iker Cruzado Jiménez. All rights reserved.
 
-**The program** is free to download and use, for personal or commercial work, under its own end-user license, which is included in the download. The sprites and animations you create with Spritke are yours.
+**The program** is free to download and use, for personal or commercial work, under its own [end-user license](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/LICENCIA.txt). Third-party licenses: [AVISOS-DE-TERCEROS.txt](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/AVISOS-DE-TERCEROS.txt). The sprites and animations you create with Spritke are yours.
 
-**Privacy:** Spritke and its Claude Desktop extension work offline and collect no data. See the [privacy policy](PRIVACY.md) and the [legal notice](LEGAL-NOTICE.md) (Spanish and English). Spritke uses third-party software under the MIT, BSD and OFL licenses (see `AVISOS-DE-TERCEROS.txt`, included in the download). Contact: **iker.cruzado.jimenez.dev@gmail.com**.
+**Privacy:** Spritke and its Claude Desktop extension work offline and collect no data. See the [privacy policy](PRIVACY.md) and the [legal notice](LEGAL-NOTICE.md) (Spanish and English). Spritke uses third-party software under the MIT, BSD and OFL licenses (see [AVISOS-DE-TERCEROS.txt](https://github.com/ikercruzadojimenez/Spritke/releases/latest/download/AVISOS-DE-TERCEROS.txt)). Contact: **iker.cruzado.jimenez.dev@gmail.com**.
 
 **This repository** is public for **portfolio purposes** and to distribute the program through its releases; it contains only documentation and images. Its contents may not be copied, modified or redistributed without written permission from the author. The source code is not public.
